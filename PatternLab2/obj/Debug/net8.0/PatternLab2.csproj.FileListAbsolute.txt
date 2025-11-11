@@ -1,0 +1,14 @@
+C:\Users\5090969\source\repos\PatternLab2\PatternLab2\bin\Debug\net8.0\PatternLab2.exe
+C:\Users\5090969\source\repos\PatternLab2\PatternLab2\bin\Debug\net8.0\PatternLab2.deps.json
+C:\Users\5090969\source\repos\PatternLab2\PatternLab2\bin\Debug\net8.0\PatternLab2.runtimeconfig.json
+C:\Users\5090969\source\repos\PatternLab2\PatternLab2\bin\Debug\net8.0\PatternLab2.dll
+C:\Users\5090969\source\repos\PatternLab2\PatternLab2\bin\Debug\net8.0\PatternLab2.pdb
+C:\Users\5090969\source\repos\PatternLab2\PatternLab2\obj\Debug\net8.0\PatternLab2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\5090969\source\repos\PatternLab2\PatternLab2\obj\Debug\net8.0\PatternLab2.AssemblyInfoInputs.cache
+C:\Users\5090969\source\repos\PatternLab2\PatternLab2\obj\Debug\net8.0\PatternLab2.AssemblyInfo.cs
+C:\Users\5090969\source\repos\PatternLab2\PatternLab2\obj\Debug\net8.0\PatternLab2.csproj.CoreCompileInputs.cache
+C:\Users\5090969\source\repos\PatternLab2\PatternLab2\obj\Debug\net8.0\PatternLab2.dll
+C:\Users\5090969\source\repos\PatternLab2\PatternLab2\obj\Debug\net8.0\refint\PatternLab2.dll
+C:\Users\5090969\source\repos\PatternLab2\PatternLab2\obj\Debug\net8.0\PatternLab2.pdb
+C:\Users\5090969\source\repos\PatternLab2\PatternLab2\obj\Debug\net8.0\PatternLab2.genruntimeconfig.cache
+C:\Users\5090969\source\repos\PatternLab2\PatternLab2\obj\Debug\net8.0\ref\PatternLab2.dll
